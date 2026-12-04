@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="贪吃蛇/贪吃蛇.vcxproj" Id="b143c6dd-f3eb-4e5e-95a7-012bd6e2b6b3" />
+</Solution>
